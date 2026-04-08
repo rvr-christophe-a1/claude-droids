@@ -1,0 +1,19 @@
+{
+  "name": "claude-droids",
+  "version": "3.2.0",
+  "description": "R2-D2 — Kit qualité pour Claude Code : skills anti-hallucination, anti-duplication, clean code",
+  "bin": {
+    "claude-droids": "bin/setup.js"
+  },
+  "scripts": {
+    "start": "node ./bin/setup.js"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skills",
+    "clean-code",
+    "ai"
+  ],
+  "license": "MIT"
+}
